@@ -15,14 +15,14 @@
       "state": "preparing",
       "target_digest": "63f6edd2a2f70838d5e3bd4c45525167ca0dba394865d62236234fbeeff371a4",
       "source": {
-        "revision": "3055e1d3f50ed5244ed29ee2f384ee12961de9a5",
+        "revision": "4a743466f8db1dd4e9c5fba2206317f52b9e2d94",
         "path": "README.md",
-        "sha256": "9fa38cd9a017fe0ea4ec6dc4280b7b2ab64cb3e3beec7d787f03db5dcc85b47a",
+        "sha256": "3e3d5a730749859b38a807d53687a4f0c5435680c2f621573bf9434df2cd4769",
         "authors": [
-          "T. F. Bloom"
+          "Paul Erdős"
         ],
-        "locator": "Erdős Problems, Problem 261, third question. The page credits T. F. Bloom as the source editor. The historical proposer of this stronger wording is unverified.",
-        "prior_credit": "Borwein and Loring constructed irrational examples. Tengely, Ulas and Zygadło and later Linmiao Xu obtained finite lower bounds on multiplicity for rational values."
+        "locator": "Mathematica Balkanica 4.33 (1974), printed page 204, Problem 4.33.8, item 8.3.",
+        "prior_credit": "Paul Erdős posed the continuum question in 1974. T. F. Bloom edits the later Erdős Problems catalogue. Borwein and Loring gave irrational examples. Tengely, Ulas and Zygadło and later Linmiao Xu gave finite lower bounds for rational values."
       },
       "reading": {
         "en": {
