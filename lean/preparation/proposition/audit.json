@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "无理值即使拥有连续统多个表示，也无法给出这一有理数见证。零与负值无合法表示。",
+      "clause": "rational-witness",
+      "conclusion": "肯定情形交付同一个有理见证，否定情形排除每个有理数具有连续统多个表示的可能。",
+      "definitions": "Lean 的 ℚ 固定有理数域，正整数序列以 x 为加权和，而有理性不落在额外的外置判据中。",
+      "dependencies": "对应仅依赖 ℚ 的语义和固定 x 后的表示子类型，并用保和的实数嵌入对接原文读法。",
+      "hypotheses": "外层可以选择任意有理值，表示谓词随后施加无限严格递增、正性、可和及等式约束。",
+      "nonvacuity": "整个正整数支集给出有理和 2，说明可选有理值包含具有合法表示的实例。",
+      "quantifiers": "外层存在量词先选取一个有理数 x，随后所有被计数的表示都在同一个 x 的纤维中。",
+      "scope_and_credit": "原刊第 8.3 问明写 rational number x，这一外层量词也见网页第三问。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "有限支集、包含零的序列、重复项与降序枚举均无法作为这一表示子类型的底层序列。",
+      "clause": "infinite-increasing-positive",
+      "conclusion": "每个合法序列枚举无限正整数支集，每个无限正整数支集按从小到大枚举得到这种序列。",
+      "definitions": "自然数函数从 k=0 开始编号，严格单调并取值于正整数，与从 k=1 编号的枚举双向对应。",
+      "dependencies": "用到 ℕ 的良序、严格单调函数的单射性以及无限正整数支集可递增枚举的基本事实。",
+      "hypotheses": "StrictMono 排除重复项，∀ k, 1 ≤ a k 排除零，整个自然数定义域排除有限支持。",
+      "nonvacuity": "a(k)=k+1 按全定义域严格递增，给出合法枚举，并为系列 x=2 提供实例。",
+      "quantifiers": "序列定义在每个自然数 k 上，严格递增要求覆盖所有递增的指标对，正性约束逐项成立。",
+      "scope_and_credit": "原刊 8.3 的无穷和按正整数索引的加权项读取，网页的题组沿用不同正整数项的表示。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "全支集求和恰好为 2。即使其他不同支集碰巧同和，它们仍分别满足同一 x 的等式。",
+      "clause": "weighted-sum",
+      "conclusion": "Lean 等式恢复 x 等于从第一项起的无穷加权和。重新编号对实际项和求和结果没有影响。",
+      "definitions": "求和项的分子取 a k 在 ℚ 中的值，分母底数为有理数 2，指数为自然数 a k。",
+      "dependencies": "使用 Mathlib 的 tsum 记号及 ℚ→ℝ 嵌入对可和族与其极限的保持。",
+      "hypotheses": "等式前的 Summable 条件确保所用的无穷和由部分和极限给出，正性与单调性沿用表示定义。",
+      "nonvacuity": "x=2 与 a(k)=k+1 具体满足该等式，说明加权和及其约束可以同时成立。",
+      "quantifiers": "对于给定的 x 和合法的 a，等式把全序列的权重相加，等式适用于每一个计入的表示。",
+      "scope_and_credit": "权重 n/2^n 来自 1974 年第 4.33.8* 题起首，8.3 与网页第三问均采用其对应无穷和。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "若某支集的实数和无理，便无可用的有理极限。即使 Lean 的 tsum 对不可和族有默认值，合取 Summable 也排除该情形。",
+      "clause": "summability",
+      "conclusion": "实数极限等于有理 x 时，ℚ 的有限部分和收敛到 x，因此满足 Summable 和等式。反向嵌入实数即得原式。",
+      "definitions": "比较各有限部分和与总和 2 可建立实数可和性。ℚ 的拓扑是由嵌入到 ℝ 引出的子空间拓扑。",
+      "dependencies": "依赖正项级数比较判别与有理数嵌入的诱导拓扑。论证直接拉回已知有理极限，无需 ℚ 完备。",
+      "hypotheses": "无限正整数支集的权重均为正，且权重总级数可和。实数和为有理数是向 ℚ 拉回极限的必要条件。",
+      "nonvacuity": "全支集的实数和为有理数 2，所以 a(k)=k+1 的权重族也在 ℚ 中可和。",
+      "quantifiers": "每个候选序列分别承受和的限制。实数级数收敛对所有合法支集成立，等于 x 才能进入纤维。",
+      "scope_and_credit": "全级数和为 2 用来解释冻结稿的假设与 Lean 谓词的相容性，历史问题归功仍来自 1974 年 8.3。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "两个序列仅在某个后续指标处分歧也产生不同支集。不同正整数权重若相同，索引依然可以区分。",
+      "clause": "distinct-support",
+      "conclusion": "取值域在子类型与相应的无限支集间给出双射，因此计数按正整数支集区分。",
+      "definitions": "支集是序列的值域。其严格递增枚举由最小元素与逐次最小的剩余元素唯一确定。",
+      "dependencies": "依赖自然数良序、函数外延性、严格单调序列的规范枚举与子类型的证明无关性。",
+      "hypotheses": "严格递增与正性保证每项恰好使用一次。子类型中的性质证明由 Lean 的证明无关性消除重复。",
+      "nonvacuity": "不同支集可因同和而落在同一纤维。严格递增只消除同一支集的重排，仍保留所有此类互异表示。",
+      "quantifiers": "固定有理 x 后比较任意两个符合表示谓词的自然数函数，其相等性由底层序列决定。",
+      "scope_and_credit": "冻结稿中英假设都以正整数项的集合区分表示，对应原问按加权项所用索引理解的不同解。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "有限多个或可数多个表示都达不到连续统。任意有限门槛可由不同有理值满足，仍缺少固定 x 的连续统下界。",
+      "clause": "continuum-cardinality",
+      "conclusion": "这些序列是 ℕ→ℕ 的子类型，基数至多 𝔠。达到下界时恰好等于 𝔠，与原刊和网页两种措辞等价。",
+      "definitions": "𝔠 表示 2^ℵ₀，Cardinal.mk 取得固定 x 的无限表示子类型的基数，≤ 表达至少。",
+      "dependencies": "用到 |ℕ→ℕ|=2^ℵ₀、子类型嵌入及 Cardinal 记号。无需用连续统假设转译原问。",
+      "hypotheses": "所有被计数对象均要满足严格递增、正性、可和性和同一个有理 x 的等式。",
+      "nonvacuity": "全体正整数的无限子集已经可以构成连续统规模，问题是能否在单个有理值的纤维中达到该规模。",
+      "quantifiers": "量词先选择一个 x，随后对其整纤维施加一个连续统基数下界。取不同 x 的结果不能累加。",
+      "scope_and_credit": "连续统下界对应 1974 年的 8.3 和网页第三问，1980 年和 1988 年在有理值表示数的问题上使用两解门槛。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "dbc7a859058689f538a5f9ca0666fdb42220811d99055859ca14a1e5990165a5",
+  "repository": "lean4human/L4H-20261214-190103-F800-RationalWithContinuumWeightedBinaryRepresentations",
+  "reviewer_operation": "site-review-58l92iPaFb3SepugOc2LjyodfvsDrWTpIihQgAjKKok",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "本审计支持当前冻结稿与冻结 Lean 之间的完整数学对应。先从 1974 年印刷第 204 页 4.33.8* 第 8.3 问及索引第三问固定存在量词、取值域、加权级数和连续统门槛。再用严格递增枚举与无限正整数支集的双射处理不同表示，以及用有理数嵌入的诱导拓扑处理实数级数和有理可和性的双向转换。连续统本身是整个序列空间的上界，所以原刊的恰有与网页和冻结稿的至少等价。",
+  "source_digest": "3e3d5a730749859b38a807d53687a4f0c5435680c2f621573bf9434df2cd4769",
+  "target_id": "proposition"
+}
