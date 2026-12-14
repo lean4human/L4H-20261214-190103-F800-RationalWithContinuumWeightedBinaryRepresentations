@@ -15,9 +15,9 @@
       "state": "preparing",
       "target_digest": "63f6edd2a2f70838d5e3bd4c45525167ca0dba394865d62236234fbeeff371a4",
       "source": {
-        "revision": "d191b00e61cf787066682f9d026457bf42b1d828",
+        "revision": "3055e1d3f50ed5244ed29ee2f384ee12961de9a5",
         "path": "README.md",
-        "sha256": "b2c3f8a4112c615803e193f5189bf57503a5ce6b120e2377dd1f2c1188b75609",
+        "sha256": "9fa38cd9a017fe0ea4ec6dc4280b7b2ab64cb3e3beec7d787f03db5dcc85b47a",
         "authors": [
           "T. F. Bloom"
         ],
