@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261214-190103-F800-RationalWithContinuumWeightedBinaryRepresentations",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "63f6edd2a2f70838d5e3bd4c45525167ca0dba394865d62236234fbeeff371a4",
+      "source": {
+        "revision": "d191b00e61cf787066682f9d026457bf42b1d828",
+        "path": "README.md",
+        "sha256": "b2c3f8a4112c615803e193f5189bf57503a5ce6b120e2377dd1f2c1188b75609",
+        "authors": [
+          "T. F. Bloom"
+        ],
+        "locator": "Erdős Problems, Problem 261, third question. The page credits T. F. Bloom as the source editor. The historical proposer of this stronger wording is unverified.",
+        "prior_credit": "Borwein and Loring constructed irrational examples. Tengely, Ulas and Zygadło and later Linmiao Xu obtained finite lower bounds on multiplicity for rational values."
+      },
+      "reading": {
+        "en": {
+          "statement": "A representation of a rational number $x$ is an infinite strictly increasing sequence $a_1<a_2<\\cdots$ of positive integers satisfying\n$$x=\\sum_{k=1}^{\\infty}\\frac{a_k}{2^{a_k}}.$$\nIs there a rational number $x$ with at least $2^{\\aleph_0}$ distinct representations?",
+          "title": "Erdős Problem 261 on a rational with continuum many weighted binary representations",
+          "value": "The target asks for one rational value attaining continuum multiplicity, with each representation determined by its support."
+        },
+        "zh": {
+          "statement": "有理数 $x$ 的一种表示是满足下式的严格递增正整数无穷序列 $a_1<a_2<\\cdots$。\n$$x=\\sum_{k=1}^{\\infty}\\frac{a_k}{2^{a_k}}.$$\n是否存在有理数 $x$，具有至少 $2^{\\aleph_0}$ 种不同的表示？",
+          "title": "Erdős 第 261 题：有理数的连续统多个加权二进制表示",
+          "value": "目标要求同一个有理数具有连续统多个不同表示。每个表示由其正整数项集合决定。"
+        }
+      }
+    }
+  }
 }
